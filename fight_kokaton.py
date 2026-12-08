@@ -239,7 +239,6 @@ def main():
                         bird.change_img(6, screen)
                         score.value += 1
                         exps.append(Explosion(bomb))
-                        pg.display.update()
                         break
 
         bombs = [bomb for bomb in bombs if bomb is not None]
